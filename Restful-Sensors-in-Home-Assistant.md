@@ -2,7 +2,7 @@
 
 ```
 rest:          
-  - resource: "https://192.168.1.108/electricity"
+  - resource: "https:// {Home Pro IP}/electricity"
     scan_interval: 15
     method: GET
     verify_ssl: false #ignore self signed cert error
@@ -32,7 +32,7 @@ rest:
                 - "lastupdated"
                 - "unit"
                 
-  - resource: "https://192.168.1.108/gas"
+  - resource: "https://{Home Pro IP}/gas"
     scan_interval: 15
     method: GET
     verify_ssl: false #ignore self signed cert error
