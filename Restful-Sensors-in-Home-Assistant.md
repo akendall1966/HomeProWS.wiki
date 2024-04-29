@@ -11,7 +11,7 @@ rest:
     sensor:
         - name: HomeProElecDmnd
           unique_id: V9QZnXbiGLgofi2BDyyGxxiZv6D5vNFtrsdKpT
-          device_class: energy
+          device_class: power
           state_class: total
           json_attributes_path: "$.consum"
           value_template: "{{ value_json.consum.instdmand | float(0) /10000 }}"
@@ -33,7 +33,7 @@ rest:
                 - "unit"
                 
   - resource: "https://{Home Pro IP}/gas"
-    scan_interval: 15
+    scan_interval: 1800
     method: GET
     verify_ssl: false #ignore self signed cert error
     headers:
